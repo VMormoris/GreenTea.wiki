@@ -6,14 +6,14 @@
   - [Third Party Libraries](#third-party-libraries)
   - [Assets](#assets)
   - [Contributing](#contributing)
-* [Prerequisites](./Prerequisites.md)
-  - [Platform](./Prerequisites.md#platform)
-  - [git](./Prerequisites.md#git)
-  - [Visual Studio](./Prerequisites.md#visual-studio)
-  - [Premake5](./Prerequisites.md#premake5)
-* [Installing the Engine](./Installing-the-Engine.md)
-  - [Clonning the Engine](./Installing-the-Engine.md#clonning-the-engine)
-  - [Building Green Tea Engine](./Installing-the-Engine.md#building-green-tea-engine)
+* [Prerequisites](./Prerequisites)
+  - [Platform](./Prerequisites#platform)
+  - [git](./Prerequisites#git)
+  - [Visual Studio](./Prerequisites#visual-studio)
+  - [Premake5](./Prerequisites#premake5)
+* [Installing the Engine](./Installing-the-Engine)
+  - [Clonning the Engine](./Installing-the-Engine#clonning-the-engine)
+  - [Building Green Tea Engine](./Installing-the-Engine#building-green-tea-engine)
 <br>
 <br>
 <br>
