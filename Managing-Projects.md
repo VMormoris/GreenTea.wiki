@@ -16,7 +16,7 @@ To create a new project start by opening the Engine, and press the big blue butt
 
 <p align="center">
 
-![New Project](./Resources/Project%20Manager/New%20Project.png)
+<img src="./Resources/Project%20Manager/New%20Project.png">
 </p>
 
 Once you have fill the both fields with the desired values press `Ok` to Create your Project _(The project will be atomatically opened by the Editor)_.
@@ -25,7 +25,7 @@ Once you have fill the both fields with the desired values press `Ok` to Create 
 
 <p align="center">
 
-![Open With](./Resources/Project%20Manager/Open%20With.png)
+<img src="./Resources/Project%20Manager/Open%20With.png">
 </p>
 
 # Opening a Project

@@ -15,7 +15,7 @@
   - [Clonning repository](./Installing-the-Engine#clonning-repository)
   - [Building Green Tea Engine](./Installing-the-Engine#building-green-tea-engine)
   - [Create shortcut](./Installing-the-Engine#create-shortcut-optional)
-* [Creating and Setting up a new Project](./Managing-Projects)
+* [Managing Projects](./Managing-Projects)
   - [Project description](./Managing-Projects#project-description)
   - [Project Manager](./Managing-Projects#project-manager)
   - [Creating a new Project](./Managing-Projects#creating-a-new-project)
