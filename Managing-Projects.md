@@ -15,8 +15,7 @@ The engine comes with a build in **Project Manager** as you can see the Picture 
 To create a new project start by opening the Engine, and press the big blue button on the top right corner of the screen `New Project`. A popup should appear that you can use to specify the Name for your Project as well as the location where the Project folder that we discuss earlier will be saved. By clicking to the folder Icon you can select the location using the default Navigation system of your operating system.
 
 <p align="center">
-
-<img src="./Resources/Project%20Manager/New%20Project.png">
+    <img src="./Resources/Project%20Manager/New%20Project.png">
 </p>
 
 Once you have fill the both fields with the desired values press `Ok` to Create your Project _(The project will be atomatically opened by the Editor)_.
@@ -24,8 +23,7 @@ Once you have fill the both fields with the desired values press `Ok` to Create 
 **NOTE:** If this is you first time starting a project using the Engine the `Open With` functionality will be triggered because your operating system doesn't know which program  to use for open `*.gt` files. In this case make sure you tick the option `Always use this app to open .gt files` and navigate to the directory where `CupOfTea.exe` is located to choose it.
 
 <p align="center">
-
-<img src="./Resources/Project%20Manager/Open%20With.png">
+    <img src="./Resources/Project%20Manager/Open%20With.png">
 </p>
 
 # Opening a Project
