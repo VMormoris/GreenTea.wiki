@@ -43,17 +43,17 @@ public:
     //Called when the entity is spawned
     virtual void Start(void) {}
     //Called right before the entity is destroyed
-	virtual void Destroy(void) {}
+    virtual void Destroy(void) {}
 
     //Called right after a Physics tick
-	virtual void FixedUpdate(void) {}
+    virtual void FixedUpdate(void) {}
     //Called every frame
-	virtual void Update(float dt) {}
+    virtual void Update(float dt) {}
 
     //Called when the Entity starts a collision with an other rigidbody
-	virtual void onCollisionStart(Entity other) {}
+    virtual void onCollisionStart(Entity other) {}
     //Called when the Entity stops colliding with an other rigidbody
-	virtual void onCollisionStop(Entity other) {}
+    virtual void onCollisionStop(Entity other) {}
 };
 ```
 
